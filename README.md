@@ -6,6 +6,10 @@ RustyTasks is a free, open-source alternative to the Windows Task Manager. It is
 
 ![RustyTasks performance page with a CPU usage graph, memory, disks and network](docs/performance.png)
 
+## Download
+
+Get `rustytasks-windows-x64.zip` from the [latest release](https://github.com/ximmo77/rustytasks/releases/latest), unpack it and start `rustytasks.exe`. There is nothing to install. The program is not signed, so Windows may warn at the first start.
+
 ## What it does
 
 - **Processes**: apps, background and Windows processes, in groups or not, filtered by kind; 12 columns to choose from, memory, disk and network in percent too; windows and services of each; drag a heading to move the column, its edge to make it wider or narrower, double-click the edge to fit it (on every page that is a list)
@@ -31,7 +35,7 @@ Windows 11 and a current Rust with the MSVC tools: `cargo build --release -p rus
 
 **Can it replace the Windows Task Manager?** Yes, if you want: turn it on in the settings and Ctrl+Shift+Esc, or keys of your choice, open RustyTasks. Windows' own Task Manager stays installed, and turning the switch off brings it back.
 
-**Is there a download?** Not yet. For now you build it yourself, see above.
+**Is there a download?** Yes, under [Releases](https://github.com/ximmo77/rustytasks/releases/latest). You can also build it yourself, see above.
 
 **Does it need administrator rights?** No. Only some things do, such as the start-up impact, processes of Windows and services.
 
