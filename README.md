@@ -2,6 +2,10 @@
 
 Windows' Task Manager in a native Rust window, with real glass.
 
+![Processes in RustyTasks](docs/processes.png)
+
+![Performance in RustyTasks](docs/performance.png)
+
 - **Processes**: apps, background and Windows processes, in groups or not, filtered by kind; 12 columns to choose from, memory, disk and network in percent too; windows and services of each; drag a heading to move the column, its edge to make it wider or narrower, double-click the edge to fit it (on every page that is a list)
 - **Performance**: a minute of history for processor (whole or per logical processor), memory, disks, network and graphics cards
 - **App history**: network use of the last 30 days
